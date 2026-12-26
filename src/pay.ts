@@ -9,3 +9,5 @@ export function splitBill(total: number, people: number): number {
   audit(total);
   return total / people;
 }
+
+export const later = 'LATER-COMMIT-MARKER';
